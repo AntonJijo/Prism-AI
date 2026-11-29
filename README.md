@@ -201,7 +201,7 @@ The project is being built with long-term architecture, scalability, and opennes
 
 # Website
 
-https://prismai-android.pages.dev
+https://prismailabs.in
 
 ---
 
